@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Josh!
-- 🌱 I’m currently finishing law school and learning coding as a hobby for now.
+- 🌱 I’m just learning coding as a hobby for now.
 - 📫 Visit my LinkedIn at https://https://linkedin.com/in/joshualaroya/
 
 <!---
